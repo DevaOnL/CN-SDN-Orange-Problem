@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.swp
+*.swo
+.venv-ryu/
+.build/
+
+# Runtime-only outputs; keep the stable proof copies instead.
+artifacts/logs/port_stats.csv
+artifacts/logs/flow_stats.csv
+
+# Local backup image not referenced by the README.
+artifacts/screenshots/controller_loaded_alt.png
